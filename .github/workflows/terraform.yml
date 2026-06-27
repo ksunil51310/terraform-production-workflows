@@ -2,7 +2,7 @@ name: Terraform Pipeline
 
 on:
   workflow_dispatch:
-  # pull_request:
+  # pull_request://
   # push:
   #   branches:
   #     - main  
